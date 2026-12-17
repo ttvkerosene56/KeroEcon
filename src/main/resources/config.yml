@@ -1,0 +1,243 @@
+# ------------------------------------------------------------
+# KeroEcon configuration
+# ------------------------------------------------------------
+
+economy:
+  starting-balance: 500.0
+  currency-symbol: "$"
+  # Percent cut taken from every /pay (0 = no tax).
+  pay-tax-percent: 0.0
+  min-pay: 1.0
+
+messages:
+  prefix: "&8[&6KeroEcon&8] &7"
+
+sell:
+  # Fallback price for any item without an explicit price below.
+  # 0 means items without a price cannot be sold.
+  default-price: 1.0
+  prices:
+    DIAMOND: 250
+    EMERALD: 150
+    NETHERITE_INGOT: 3500
+    NETHERITE_SCRAP: 800
+    ANCIENT_DEBRIS: 900
+    DIAMOND_BLOCK: 2250
+    EMERALD_BLOCK: 1350
+    GOLD_INGOT: 45
+    IRON_INGOT: 30
+    COPPER_INGOT: 10
+    NETHERITE_BLOCK: 31500
+    DIAMOND_ORE: 500
+    DEEPSLATE_DIAMOND_ORE: 500
+    EMERALD_ORE: 320
+    GOLD_ORE: 120
+    IRON_ORE: 80
+    COAL: 8
+    REDSTONE: 4
+    LAPIS_LAZULI: 6
+    QUARTZ: 12
+    AMETHYST_SHARD: 25
+    OBSIDIAN: 20
+    CRYING_OBSIDIAN: 60
+    ENDER_PEARL: 60
+    ENDER_EYE: 180
+    BLAZE_ROD: 45
+    GHAST_TEAR: 80
+    NETHER_STAR: 25000
+    TOTEM_OF_UNDYING: 8000
+    ECHO_SHARD: 1200
+    NETHERITE_UPGRADE_SMITHING_TEMPLATE: 1500
+    BONE: 3
+    STRING: 2
+    GUNPOWDER: 6
+    SLIME_BALL: 10
+    LEATHER: 5
+    FEATHER: 2
+    WHEAT: 2
+    CARROT: 2
+    POTATO: 2
+    SUGAR_CANE: 2
+    MELON_SLICE: 1
+    PUMPKIN: 4
+    SWEET_BERRIES: 1
+    COCOA_BEANS: 2
+    APPLE: 4
+    GOLDEN_APPLE: 250
+    ENCHANTED_GOLDEN_APPLE: 8000
+    GOLDEN_CARROT: 10
+    COOKED_BEEF: 6
+    COOKED_PORKCHOP: 6
+    COOKED_CHICKEN: 5
+    COOKED_MUTTON: 5
+    COOKED_COD: 4
+    COOKED_SALMON: 5
+    BREAD: 3
+    ROTTEN_FLESH: 1
+    EXPERIENCE_BOTTLE: 25
+    ARROW: 4
+    TIPPED_ARROW: 8
+    SPECTRAL_ARROW: 10
+    SHULKER_SHELL: 900
+    ELYTRA: 12000
+    DRAGON_HEAD: 5000
+    SPONGE: 150
+    WET_SPONGE: 180
+    SEA_LANTERN: 40
+    PRISMARINE_SHARD: 8
+    INK_SAC: 3
+    GLOW_INK_SAC: 10
+    HONEYCOMB: 8
+    CHORUS_FRUIT: 3
+    POPPED_CHORUS_FRUIT: 6
+    SHROOMLIGHT: 12
+    SCULK: 5
+
+shop:
+  main-title: "&8KeroEcon Shop"
+  category-title: "&8Shop &8» {category}"
+  # Slot is the position in the main shop menu (0-53).
+  categories:
+    pvp-gear:
+      name: "&cPvP Gear"
+      icon: DIAMOND_SWORD
+      slot: 10
+      items:
+        - {material: DIAMOND_HELMET, amount: 1, price: 3000}
+        - {material: DIAMOND_CHESTPLATE, amount: 1, price: 4800}
+        - {material: DIAMOND_LEGGINGS, amount: 1, price: 4200}
+        - {material: DIAMOND_BOOTS, amount: 1, price: 3600}
+        - {material: DIAMOND_SWORD, amount: 1, price: 4000}
+        - {material: DIAMOND_AXE, amount: 1, price: 3800}
+        - {material: SHIELD, amount: 1, price: 1200}
+        - {material: BOW, amount: 1, price: 1500}
+        - {material: CROSSBOW, amount: 1, price: 1600}
+        - {material: ARROW, amount: 64, price: 640}
+        - {material: GOLDEN_APPLE, amount: 8, price: 2000}
+        - {material: ENCHANTED_GOLDEN_APPLE, amount: 1, price: 9000}
+        - {material: ENDER_PEARL, amount: 16, price: 960}
+        - {material: GOLDEN_CARROT, amount: 64, price: 640}
+        - {material: COOKED_BEEF, amount: 64, price: 384}
+        - {material: EXPERIENCE_BOTTLE, amount: 64, price: 1600}
+        - {material: TOTEM_OF_UNDYING, amount: 1, price: 9000}
+        - {material: NETHERITE_INGOT, amount: 1, price: 4200}
+    potions:
+      name: "&5Brewing"
+      icon: BREWING_STAND
+      slot: 12
+      items:
+        - {material: BREWING_STAND, amount: 1, price: 800}
+        - {material: BLAZE_POWDER, amount: 16, price: 720}
+        - {material: GHAST_TEAR, amount: 4, price: 320}
+        - {material: GLOWSTONE_DUST, amount: 32, price: 320}
+        - {material: REDSTONE, amount: 64, price: 256}
+        - {material: GUNPOWDER, amount: 32, price: 192}
+        - {material: SPIDER_EYE, amount: 16, price: 128}
+        - {material: GLASS_BOTTLE, amount: 16, price: 96}
+        - {material: SUGAR, amount: 32, price: 96}
+        - {material: MAGMA_CREAM, amount: 8, price: 400}
+    blocks:
+      name: "&aBlocks"
+      icon: GRASS_BLOCK
+      slot: 14
+      items:
+        - {material: OBSIDIAN, amount: 32, price: 640}
+        - {material: CRYING_OBSIDIAN, amount: 16, price: 960}
+        - {material: END_STONE, amount: 64, price: 640}
+        - {material: SAND, amount: 64, price: 256}
+        - {material: GRAVEL, amount: 64, price: 256}
+        - {material: COBBLESTONE, amount: 64, price: 128}
+        - {material: OAK_LOG, amount: 64, price: 384}
+        - {material: GLASS, amount: 64, price: 448}
+        - {material: TNT, amount: 16, price: 960}
+        - {material: SEA_LANTERN, amount: 32, price: 1280}
+    farming:
+      name: "&eFarming"
+      icon: WHEAT
+      slot: 16
+      items:
+        - {material: WHEAT_SEEDS, amount: 32, price: 128}
+        - {material: BONE_MEAL, amount: 32, price: 192}
+        - {material: CARROT, amount: 32, price: 128}
+        - {material: POTATO, amount: 32, price: 128}
+        - {material: SUGAR_CANE, amount: 32, price: 128}
+        - {material: MELON_SLICE, amount: 32, price: 128}
+        - {material: PUMPKIN, amount: 16, price: 128}
+        - {material: SWEET_BERRIES, amount: 32, price: 128}
+        - {material: BAMBOO, amount: 32, price: 128}
+        - {material: EGG, amount: 16, price: 96}
+    misc:
+      name: "&bMisc"
+      icon: ENDER_CHEST
+      slot: 22
+      items:
+        - {material: ENDER_CHEST, amount: 1, price: 8000}
+        - {material: NAME_TAG, amount: 1, price: 2500}
+        - {material: SADDLE, amount: 1, price: 2000}
+        - {material: ANVIL, amount: 1, price: 3000}
+        - {material: ENCHANTING_TABLE, amount: 1, price: 6000}
+        - {material: LEAD, amount: 1, price: 800}
+        - {material: FIREWORK_ROCKET, amount: 32, price: 640}
+        - {material: SHULKER_SHELL, amount: 1, price: 950}
+        - {material: LODESTONE, amount: 1, price: 1500}
+        - {material: RESPAWN_ANCHOR, amount: 1, price: 2500}
+
+auction:
+  min-price: 1.0
+  # Percent of the sale price the seller receives (rest is burned as tax).
+  tax-percent: 5.0
+  max-listings: 10
+  listing-hours: 48
+  browse-title: "&8Auction House"
+
+tpa:
+  cooldown-seconds: 30
+  request-timeout-seconds: 60
+  warmup-seconds: 5
+  cancel-on-move: true
+  cancel-on-damage: true
+
+homes:
+  max-name-length: 16
+  default-limit: 3
+
+combat:
+  # Seconds players stay combat-tagged after PvP damage.
+  tag-seconds: 30
+  # Tag both fighters on any PvP damage, anywhere on the server.
+  tag-on-pvp: true
+  # Re-apply the tag on further PvP damage while tagged.
+  refresh-on-damage: true
+  # Players who quit while tagged die on the spot (items and XP drop).
+  combat-log-death: true
+  # Commands blocked while combat-tagged (root names, namespace prefixes ignored).
+  blocked-commands: [spawn, setspawn, tpa, tpahere, tpaccept, tpadeny, tpacancel, tpatoggle,
+    home, sethome, delhome, homes, shop, ah, auction, auctionhouse, orders, order,
+    rtp, rtpq, rtpqueue, sell, sellall, worth, pay]
+
+rtp:
+  # Random arena search radius around world spawn, in blocks.
+  radius: 10000
+  # Horizontal distance between the two teleported players.
+  gap-blocks: 15
+  countdown-seconds: 5
+  # Candidates tested before giving up (each loads its chunk async).
+  max-attempts: 200
+
+# Set at runtime with /setspawn; stored here when set.
+#spawn:
+#  world: world
+#  x: 0.0
+#  y: 64.0
+#  z: 0.0
+#  yaw: 0.0
+#  pitch: 0.0
+
+# Ranks are detected with the permission keroecon.rank.<key>.
+# The last matching entry in this list wins, so list higher ranks lower.
+# Add your ranks here when you are ready, e.g.:
+#   vip: { sell-multiplier: 1.25, home-limit: 7 }
+ranks:
+  default:
+    sell-multiplier: 1.0
+    home-limit: 3
