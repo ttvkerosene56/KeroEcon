@@ -1,0 +1,95 @@
+name: KeroEcon
+version: 1.2.0
+main: dev.kero.keroecon.KeroEconPlugin
+api-version: '1.21'
+authors: [Kero]
+description: Set-price economy with shop, auction house, stats, TPA and homes.
+softdepend: [Vault]
+
+commands:
+  balance:
+    description: Show your balance.
+    aliases: [bal, money]
+  baltop:
+    description: Show the richest players.
+  pay:
+    description: Pay another player.
+    permission: keroecon.pay
+  keroecon:
+    description: KeroEcon admin command.
+    aliases: [ke, ecoadmin]
+    permission: keroecon.admin
+  sell:
+    description: Sell the item in your hand.
+  sellall:
+    description: Sell every sellable item in your inventory.
+  worth:
+    description: Show the total sell value of your inventory.
+  shop:
+    description: Open the item shop.
+  ah:
+    description: Open the auction house.
+    aliases: [auctionhouse, auction]
+  stats:
+    description: Show PvP stats.
+    aliases: [stat, kdstats]
+  tpa:
+    description: Request to teleport to a player.
+  tpahere:
+    description: Request a player to teleport to you.
+  tpaccept:
+    description: Accept a teleport request.
+  tpadeny:
+    description: Deny a teleport request.
+  tpacancel:
+    description: Cancel your outgoing teleport request.
+  tpatoggle:
+    description: Toggle incoming teleport requests.
+  sethome:
+    description: Set a home.
+  home:
+    description: Teleport to a home.
+  delhome:
+    description: Delete a home.
+  homes:
+    description: List your homes.
+  rtpq:
+    description: Join the random PvP teleport queue.
+    aliases: [rtpqueue]
+  spawn:
+    description: Teleport to the server spawn.
+  setspawn:
+    description: Set the server spawn.
+    permission: keroecon.setspawn
+
+permissions:
+  keroecon.admin:
+    description: KeroEcon admin access.
+    default: op
+  keroecon.pay:
+    description: Allow using /pay.
+    default: true
+  keroecon.sell:
+    description: Allow selling items.
+    default: true
+  keroecon.shop:
+    description: Allow using the shop.
+    default: true
+  keroecon.ah:
+    description: Allow using the auction house.
+    default: true
+  keroecon.stats:
+    description: Allow viewing stats.
+    default: true
+  keroecon.tpa:
+    description: Allow teleport requests.
+    default: true
+  keroecon.homes:
+    description: Allow homes.
+    default: true
+  keroecon.rtp:
+    description: Allow using the RTP queue.
+    default: true
+  keroecon.setspawn:
+    description: Allow setting the server spawn.
+    default: op
